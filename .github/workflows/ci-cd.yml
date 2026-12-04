@@ -29,7 +29,7 @@ jobs:
         echo "$PATH:/home/runner/.local/share/coursier/bin" >> $GITHUB_PATH
         sudo apt-get update
         sudo apt-get install libwoff1\
-          libvpx9\
+          libvpx-dev\
           libevent-2.1-7t64\
           libopus0\
           libgstreamer-plugins-base1.0-0\
@@ -83,7 +83,7 @@ jobs:
         echo "$PATH:/home/runner/.local/share/coursier/bin" >> $GITHUB_PATH
         sudo apt-get update
         sudo apt-get install libwoff1\
-          libvpx9\
+          libvpx-dev\
           libevent-2.1-7t64\
           libopus0\
           libgstreamer-plugins-base1.0-0\
