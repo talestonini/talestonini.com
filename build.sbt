@@ -2,7 +2,7 @@ import org.scalajs.linker.interface.ModuleSplitStyle
 import sbt.internal.util.ManagedLogger
 
 val scalaVer    = "3.9.0" // update prep_public.sh to match this version
-val circeVer    = "0.14.16"
+val circeVer    = "0.14.17"
 val http4sVer   = "0.23.38"
 val javaTimeVer = "2.11.0"
 
@@ -64,7 +64,7 @@ lazy val ttDotCom = project
       "org.http4s" %%% "http4s-circe"    % http4sVer,
       "org.http4s" %%% "http4s-client"   % http4sVer,
       "org.http4s" %%% "http4s-dom"      % "0.2.12", // this is maintained by Arman Bilge
-      "io.monix"   %%% "monix-execution" % "3.5.0",
+      "io.monix"   %%% "monix-execution" % "3.5.2",
 
       // Java Time for Scala.js
       "io.github.cquiroz" %%% "scala-java-time"      % javaTimeVer,
