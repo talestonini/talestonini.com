@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "d3": "^7.9.2",
-    "firebase": "^13.4.0",
+    "firebase": "^13.5.0",
     "word-cloud": "file:./src/main/node/word-cloud"
   }
 }
